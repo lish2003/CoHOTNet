@@ -1,0 +1,18 @@
+{
+    "train":
+    {
+        "model": "CoHOTNet", 
+        "data_root" : "./data",
+        "save_dir" : "./model",
+        "graph_type" : "Graph_CoHOTNet",
+        "repeat" : 3,
+        "fold" : 0,
+        "epochs" : 800,
+        "batch_size" : 128,
+        "early_stop_epoch" : 50,
+        "lr" : 1e-4,
+        "save_model": true, 
+        "create" : true,
+        "mark": null
+    }
+}
